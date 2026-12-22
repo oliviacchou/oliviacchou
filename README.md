@@ -15,7 +15,7 @@ With an M.S. in Applied Analytics from Columbia University (December 2026) and a
 
 I'm currently looking for **Data Analyst / Data Scientist** roles, where I can turn ambiguous business questions into clear, data-driven answers.
 
-- 🎓 M.S. Applied Analytics, Columbia University (Dec 2026)
+- 🎓 M.S. Applied Analytics, Columbia University 
 - 🎓 B.S. Business Administration (Information Systems & Business Analytics), Boston University
 - 🌏 Based in New York, NY / Taipei, Taiwan
 
