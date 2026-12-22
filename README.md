@@ -37,13 +37,13 @@ I'm currently looking for **Data Analyst / Data Scientist** roles, **available i
 |---|---|---|
 | [Credit Card Spend Prediction](https://github.com/oliviacchou/credit-card-spend-prediction) | Ranked top 2% (7/354) building ML models to predict monthly credit card spend from demographic & transaction data | Python, scikit-learn |
 | [Cross-Store Sales & Inventory Analytics](https://github.com/oliviacchou/retail-sales-inventory-analytics) | Built a normalized PostgreSQL data model (16 tables, 6,300+ records) and ETL pipeline; analyzed sales trends via SQL + Metabase | SQL, Python, PostgreSQL, Metabase |
-| [Uber One Churn & Retention Analysis](https://github.com/oliviacchou/uber-one-churn-retention-analysis) | Identified a 65.8% churn rate among Uber Eats–only users via cohort and segmentation analysis; built interactive Tableau dashboards | Tableau, Excel |
-| [Nutrition & Fitness Recommendation Engine](https://github.com/oliviacchou/nutrition-fitness-recommendation-engine) | Built a PySpark pipeline processing 5,000+ records into MongoDB/Neo4j for graph-based personalized meal & workout recommendations | Python, PySpark, MongoDB, Neo4j |
-| [Pokémon Relational Database Design](https://github.com/oliviacchou/pokemon-relational-database) | Designed and normalized an 11+ table relational schema; built advanced SQL queries and views for statistical insights | SQL |
-| [Predicting Oscar Winners with ML](https://github.com/oliviacchou/oscar-winner-prediction-ml) | Built kNN, Random Forest, Neural Network & Logistic Regression models to forecast 2023 Oscar winners; 20-page analytical report | Python |
-| [Cross-Functional CORE Business Plan](https://github.com/oliviacchou/core-restaurant-business-plan) | Led analytics sub-team on a 100-page restaurant business plan; ran simulation, cluster, conjoint & sensitivity analyses | Excel (XLMiner, Solver) |
 | [Conversational Movie Recommendation Agent](https://github.com/oliviacchou/movie-rec-agent) | Built a tool-calling LLM agent with FAISS semantic search and a rule-based validator; achieved 100% constraint-valid recommendations vs. 71% for an LLM without tools | Python, FastAPI, Docker, FAISS |
 | [Airbnb Pricing Analysis](https://github.com/oliviacchou/airbnb-pricing-analysis) | Combined factor analysis, clustering, NLP topic modeling & SARIMA forecasting to find pricing drivers across 437 listings; Ridge regression (R²=0.628) outperformed a neural network that overfit the data | Python, scikit-learn, statsmodels |
+| [Uber One Churn & Retention Analysis](https://github.com/oliviacchou/uber-one-churn-retention-analysis) | Identified a 65.8% churn rate among Uber Eats–only users via cohort and segmentation analysis; built interactive Tableau dashboards | Tableau, Excel |
+| [Nutrition & Fitness Recommendation Engine](https://github.com/oliviacchou/nutrition-fitness-recommendation-engine) | Built a PySpark pipeline processing 5,000+ records into MongoDB/Neo4j for graph-based personalized meal & workout recommendations | Python, PySpark, MongoDB, Neo4j |
+| [Predicting Oscar Winners with ML](https://github.com/oliviacchou/oscar-winner-prediction-ml) | Built kNN, Random Forest, Neural Network & Logistic Regression models to forecast 2023 Oscar winners; 20-page analytical report | Python |
+| [Pokémon Relational Database Design](https://github.com/oliviacchou/pokemon-relational-database) | Designed and normalized an 11+ table relational schema; built advanced SQL queries and views for statistical insights | SQL |
+| [Cross-Functional CORE Business Plan](https://github.com/oliviacchou/core-restaurant-business-plan) | Led analytics sub-team on a 100-page restaurant business plan; ran simulation, cluster, conjoint & sensitivity analyses | Excel (XLMiner, Solver) |
 
 ---
 
