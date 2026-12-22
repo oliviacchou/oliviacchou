@@ -11,9 +11,9 @@
 
 ### 🧭 About Me
 
-I'm a graduate student at Columbia University (M.S. Applied Analytics), with a background in business analytics & information systems from Boston University. I've worked across operations, corporate strategy, and investment banking at **Uber**, **Standard Chartered Bank**, and **Foxconn Technologies**, and I now build end-to-end data projects spanning **SQL/database design, machine learning, and BI dashboards**.
+I recently graduated from Columbia University with an M.S. in Applied Analytics, with a background in business analytics & information systems from Boston University. I've worked across operations, corporate strategy, and investment banking at **Uber**, **Standard Chartered Bank**, and **Foxconn Technologies**, and I now build end-to-end data projects spanning **SQL/database design, machine learning, and BI dashboards**.
 
-I'm currently looking for **Data Analyst / Data Scientist** roles starting **December 2026**, where I can turn ambiguous business questions into clear, data-driven answers.
+I'm currently looking for **Data Analyst / Data Scientist** roles, **available immediately**, where I can turn ambiguous business questions into clear, data-driven answers.
 
 - 🎓 M.S. Applied Analytics, Columbia University (Dec 2026)
 - 🎓 B.S. Business Administration (Information Systems & Business Analytics), Boston University
@@ -42,6 +42,8 @@ I'm currently looking for **Data Analyst / Data Scientist** roles starting **Dec
 | [Pokémon Relational Database Design](https://github.com/oliviacchou/pokemon-relational-database) | Designed and normalized an 11+ table relational schema; built advanced SQL queries and views for statistical insights | SQL |
 | [Predicting Oscar Winners with ML](https://github.com/oliviacchou/oscar-winner-prediction-ml) | Built kNN, Random Forest, Neural Network & Logistic Regression models to forecast 2023 Oscar winners; 20-page analytical report | Python |
 | [Cross-Functional CORE Business Plan](https://github.com/oliviacchou/core-restaurant-business-plan) | Led analytics sub-team on a 100-page restaurant business plan; ran simulation, cluster, conjoint & sensitivity analyses | Excel (XLMiner, Solver) |
+| [Conversational Movie Recommendation Agent](https://github.com/oliviacchou/movie-rec-agent) | Built a tool-calling LLM agent with FAISS semantic search and a rule-based validator; achieved 100% constraint-valid recommendations vs. 71% for an LLM without tools | Python, FastAPI, Docker, FAISS |
+| [Airbnb Pricing Analysis](https://github.com/oliviacchou/airbnb-pricing-analysis) | Combined factor analysis, clustering, NLP topic modeling & SARIMA forecasting to find pricing drivers across 437 listings; Ridge regression (R²=0.628) outperformed a neural network that overfit the data | Python, scikit-learn, statsmodels |
 
 ---
 
