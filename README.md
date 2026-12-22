@@ -11,9 +11,9 @@
 
 ### 🧭 About Me
 
-I recently graduated from Columbia University with an M.S. in Applied Analytics, with a background in business analytics & information systems from Boston University. I've worked across operations, corporate strategy, and investment banking at **Uber**, **Standard Chartered Bank**, and **Foxconn Technologies**, and I now build end-to-end data projects spanning **SQL/database design, machine learning, and BI dashboards**.
+With an M.S. in Applied Analytics from Columbia University (December 2026) and a background in Business Analytics and Information Systems from Boston University, I bring experience across operations, corporate strategy, and investment banking at Uber, Standard Chartered Bank, and Foxconn Technology Group. I combine business acumen with technical expertise in **SQL, machine learning, and business intelligence** to turn data into actionable insights.
 
-I'm currently looking for **Data Analyst / Data Scientist** roles, **available immediately**, where I can turn ambiguous business questions into clear, data-driven answers.
+I'm currently looking for **Data Analyst / Data Scientist** roles, where I can turn ambiguous business questions into clear, data-driven answers.
 
 - 🎓 M.S. Applied Analytics, Columbia University (Dec 2026)
 - 🎓 B.S. Business Administration (Information Systems & Business Analytics), Boston University
